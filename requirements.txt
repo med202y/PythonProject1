@@ -1,9 +1,10 @@
+streamlit
 numpy
-scipy
 pandas
-scikit-learn
+plotly
 rasterio
+scikit-learn
+joblib
+scipy
 matplotlib
 torch
-streamlit
-plotly
