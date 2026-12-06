@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+*.pyo
+.idea/
+.vscode/
+.env
+.venv/
+venv/
+
+data/
+data_haouz/
+outputs/
+outputs_haouz/
+
+# local backups
+_backup_my_changes/
+_fix_models.py
